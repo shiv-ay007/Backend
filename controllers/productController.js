@@ -1,5 +1,5 @@
 const Product = require('../models/product');
-const cloudinary = require('../Config/cloudinary');
+const cloudinary = require('../config/cloudinary');
 
 const getProducts = async (req, res) => {
     try {

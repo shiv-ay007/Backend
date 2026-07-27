@@ -1,5 +1,5 @@
 const Category = require('../models/category');
-const cloudinary = require('../Config/cloudinary');
+const cloudinary = require('../config/cloudinary');
 
 const getCategories = async (req, res) => {
     try {

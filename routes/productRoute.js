@@ -3,7 +3,7 @@ const productRouter = express.Router();
 
 const upload = require('../middleware/upload');
 const auth = require('../middleware/auth');
-const { getProducts, createProduct, updateProduct, deleteProduct } = require('../Controllers/productController');
+const { getProducts, createProduct, updateProduct, deleteProduct } = require('../controllers/productController');
 
 productRouter.get('/all-products', getProducts);
 productRouter.post('/create-product', auth, upload.single('image'), createProduct);

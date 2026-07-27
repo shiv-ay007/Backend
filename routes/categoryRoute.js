@@ -3,7 +3,7 @@ const categoryRouter = express.Router();
 
 const upload = require('../middleware/upload');
 const auth = require('../middleware/auth');
-const { getCategories, createCategory, updateCategory, deleteCategory } = require('../Controllers/categoryControler');
+const { getCategories, createCategory, updateCategory, deleteCategory } = require('../controllers/categoryControler');
 
 categoryRouter.get('/all-categories', getCategories);
 categoryRouter.post('/create-category', auth, upload.single('image'), createCategory);

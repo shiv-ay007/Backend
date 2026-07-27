@@ -2,7 +2,7 @@ const express = require('express');
 const orderRouter = express.Router();
 
 const auth = require('../middleware/auth');
-const { getOrders, createOrder, updateOrderStatus, deleteOrder } = require('../Controllers/orderController');
+const { getOrders, createOrder, updateOrderStatus, deleteOrder } = require('../controllers/orderController');
 
 orderRouter.get('/all-orders', getOrders);
 orderRouter.post('/create-order', createOrder);

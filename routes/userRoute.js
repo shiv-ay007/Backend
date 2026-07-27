@@ -9,7 +9,7 @@ const {
     getAllUsers,
     getUserProfile,
     deleteUser
-} = require("../Controllers/userController");
+} = require("../controllers/userController");
 const auth = require('../middleware/auth');
 
 userRouter.post("/register", registerUser);
