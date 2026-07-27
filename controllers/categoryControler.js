@@ -4,7 +4,7 @@ const cloudinary = require('../config/cloudinary');
 const getCategories = async (req, res) => {
     try {
         const categories = await Category.find().sort({ _id: -1 });
-        res.json({ success: true, categories });
+        res.json({ success: true, categories, category: categories, data: categories });
     } catch (error) {
         res.status(500).json({ message: "Error fetching categories", error: error.message });
     }
