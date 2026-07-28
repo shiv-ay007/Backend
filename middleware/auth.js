@@ -11,7 +11,7 @@ const auth = (req, res, next) => {
     }
 
     try {
-        const secret = process.env.JWT_SECRET || process.env.jwt_secret_key || "secret_key";
+        const secret = process.env.JWT_SECRET_KEY || process.env.jwt_secret_key || process.env.JWT_SECRET || "secret_key";
         const decoded = jwt.verify(token, secret);
         req.user = decoded;
         next();
@@ -21,4 +21,3 @@ const auth = (req, res, next) => {
 };
 
 module.exports = auth;
-
